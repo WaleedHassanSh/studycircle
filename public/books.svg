@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 238" fill="none">
+  <!-- Soft backdrop and the path of the paper plane -->
+  <path fill="#dfd8ff" d="M91 182c-41-54 26-94 77-99 52-6 63-56 147-54 90 3 95 59 88 89-9 37 35 41 7 67-32 30-276 31-319-3Z"/>
+  <ellipse cx="250" cy="206" rx="166" ry="10" fill="#d0c6f7"/>
+  <path d="M7 148c68 16 110-37 73-43-29-5-35 44 3 50 20 4 52-20 41-72" stroke="#8371d5" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+  <g stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#49358f">
+      <path fill="#fffdf5" d="m60 54 88-30-21 60-23-20-22 9 6-16Z"/>
+      <path fill="#9981ec" d="m82 73 6-16 60-33-44 40Z"/>
+      <path fill="#6851bd" d="m82 73 13-17 9 8Z"/>
+      <path d="m95 56 53-32"/>
+    </g>
+    <!-- A small potted plant -->
+    <path d="M362 164q-13-45-42-56m46 48q15-51 31-74m-33 73q-5-26 1-62" stroke="#214c50" stroke-width="3"/>
+    <path fill="#449982" d="M356 143q-49-6-49-44c28-4 45 17 49 44Z"/>
+    <path fill="#4dbaa0" d="M363 120q-40-32-6-70 27 32 6 70Z"/>
+    <path fill="#287563" d="M373 134c-5-25 15-53 43-56 0 23-21 52-43 56Z"/>
+    <path fill="#58b59a" d="M369 158q19-42 63-31c-13 24-28 35-63 31Z"/>
+    <path d="M361 142q-19-23-36-29m40 12-5-44m15 52 23-34m-27 59q19-16 41-24" stroke="#255452"/>
+    <path fill="#ee885a" stroke="#442c55" d="M336 154h62l-8 43q-19 15-46 1Z"/>
+    <path fill="#ffa16d" stroke="#442c55" d="M333 149h68v13h-68Z"/>
+    <path d="M351 171l2 15m6-15 1 6" stroke="#ffce93"/>
+    <!-- Book spines, covers and page edges -->
+    <g stroke="#36265b" stroke-width="2.7">
+      <path d="M127 162h201q-9 19 0 38H129c-32 0-32-38-2-38Z" fill="#7350dc"/>
+      <path fill="#fff8e5" d="M243 166h81q-10 14 0 30h-81c-17 0-17-30 0-30Z"/>
+      <path d="M252 176h62m-35 8h36" stroke-width="1.8" stroke="#ddc9ad"/>
+      <path d="M135 169q-7 12 0 24m10-24q-7 12 0 24m61-24q-7 12 0 24" stroke="#d2baff" stroke-width="3.7"/>
+      <path fill="#ffa573" d="M115 126h192c28 0 27 36 0 36H115q8-18 0-36Z"/>
+      <path fill="#fff9e7" d="M119 131h85c15 0 14 26 0 26h-85q7-13 0-26Z"/>
+      <path d="M132 140h68m-53 8h48" stroke-width="1.8" stroke="#dcc4a6"/>
+      <path d="M253 138h44m-44 9h28" stroke="#8d453d" stroke-width="3"/>
+      <path fill="#ffcf55" d="M137 96h173q-8 16 0 30H137c-24 0-24-30 0-30Z"/>
+      <path fill="#fff9e7" d="M242 100h63q-4 10 0 22h-63c-14 0-14-22 0-22Z"/>
+      <path d="M251 110h45" stroke="#e5d2ad"/>
+      <path fill="#f26861" d="M267 112v31l9-7 9 7v-31Z"/>
+      <path d="M147 103q-4 8 0 16m12-16q-4 8 0 16" stroke="#a7643e" stroke-width="3"/>
+    </g>
+    <!-- Graduation cap -->
+    <g transform="rotate(-8 223 72)" stroke="#302348" stroke-width="2.8">
+      <path fill="#3c306b" d="M176 55h98l-3 34q-41-13-93-2Z"/>
+      <path fill="#292044" d="M178 78q48 13 93-1v12q-37-11-93-2Z" stroke="none"/>
+      <path fill="#50408a" d="m126 50 96-29 104 34-99 25Z"/>
+      <path d="m142 50 68-20" stroke="#8371bc" stroke-width="3"/>
+      <path d="m223 50-60 14-1 35" stroke-width="4.2" stroke="#f8ba46"/>
+      <ellipse fill="#ffce5d" cx="223" cy="49" rx="7.5" ry="4" stroke-width="2"/>
+      <path fill="#ffbd40" d="M160 93q-7 12-6 26l8-2 7 2q1-14-5-26Z" stroke-width="2"/>
+      <circle cx="162" cy="94" r="5" fill="#ffda6d" stroke-width="2"/>
+    </g>
+    <path fill="#ffcc63" stroke="#53397e" stroke-width="2" d="M327 12q0 17 15 18-15 1-15 18-1-17-16-18 15-1 16-18Z"/>
+    <path fill="#9875f1" d="M420 33q0 17 15 18-15 1-15 18 0-17-15-18 15-1 15-18ZM84 161q0 12 11 14-11 0-11 14-1-14-12-14 11-1 12-14Z"/>
+    <path d="m44 77-12 3m18 6-9 8m346-49 6-12m3 20 12-6M100 195l-8 6" stroke="#ff976d" stroke-width="4"/>
+    <circle cx="20" cy="115" r="4" fill="#fcbd48"/>
+    <circle cx="439" cy="95" r="4" fill="#9172ed"/>
+  </g>
+</svg>
