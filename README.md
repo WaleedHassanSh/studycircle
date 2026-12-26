@@ -1,5 +1,7 @@
 # StudyCircle
 
+[Open the live application](https://studycircle-hazel.vercel.app/)
+
 StudyCircle is a React student directory and study group planner. Search for classmates by name, username or email, filter by topic, and open a profile to see study preferences. Choose a group and compare the members’ preferred times before saving a session.
 
 ## Run locally

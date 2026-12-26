@@ -57,7 +57,7 @@ function App() {
     try {
       if (localStorage.studyCircle) {
         const saved = JSON.parse(localStorage.studyCircle);
-        if (Array.isArray(saved.ids)) setIds(saved.ids);
+        setIds(saved.ids.filter(id => typeof id === "number"));
         if (saved.plan && typeof saved.plan.title === "string" && typeof saved.plan.time === "string") {
           setPlan(saved.plan);
         }
